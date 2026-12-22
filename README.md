@@ -1,6 +1,6 @@
 # NetOV
 
-**NetOV** is an experimental reinforcement-learning environment framework built on top of my neural-network framework, **[NetJet](https://github.com/Moha33edYasin/NetJet/)**.
+**NetOV** is an experimental reinforcement-learning environment framework (no vibe coding) built on top of my neural-network framework, **[NetJet](https://github.com/Moha33edYasin/NetJet/)**.
 
 The goal of NetOV is to provide a lightweight way to construct environments, agents, state representations, actions, rewards, and training loops around neural networks without relying on high-level reinforcement-learning frameworks.
 
